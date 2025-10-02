@@ -1,0 +1,18 @@
+.red{
+    background-color: red;
+    margin-right: auto;
+    
+}
+
+.blue{
+    background-color: blue;
+ margin-top: 200px;
+}
+
+.green{
+        margin-left: auto;
+   background-color: green;
+}
+
+div{ height: 500px;
+    width: 500px;}
